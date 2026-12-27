@@ -9,5 +9,5 @@ Will replace the string '1234' to the string 'anic17' in the file 'user.txt'
 and then saving the result into 'Replaced.txt'
 
 
-Find more creations at www.thebateam.org
-#anic17 with #TheBATeam
+Find more creations at https://batch-man.com (Note: thebateam.org is retired; batch-man.com is the next generation of the TheBATeam project and is actively managed)
+#anic17 with #TheBATeam (Now Batch-Man)

@@ -1,6 +1,6 @@
 @echo off
 cls
-title StringReplace Usage - Demo - www.thebateam.org - Example by anic17
+title StringReplace Usage - Demo - https://batch-man.com - Example by anic17
 Set "Path=%Path%;%CD%;%CD%\Files;"
 echo Contents of the file 'Example.txt'
 echo.

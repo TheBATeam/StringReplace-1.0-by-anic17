@@ -1,2 +1,2 @@
 Example file to replace some string using StringReplace 1.0 by anic17
-www.thebateam.org
+https://batch-man.com (Note: thebateam.org is retired; batch-man.com is the next generation of the TheBATeam project and is actively managed)

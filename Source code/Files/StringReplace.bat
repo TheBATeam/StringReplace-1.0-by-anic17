@@ -111,8 +111,8 @@ echo StringReplace "1234" "anic17" user.txt Replaced.txt
 echo Will replace the string '1234' to the string 'anic17' in the file 'user.txt'
 echo and then saving the result into 'Replaced.txt'
 echo.
-echo Find more creations at www.thebateam.org
-echo #anic17 with #TheBATeam
+echo Find more creations at https://batch-man.com
+echo #anic17 with #TheBATeam ^(Now Batch-Man^)
 
 :exit
 :: Quit the program restoring the original codepage
